@@ -52,7 +52,6 @@ Header: {{token}}
 
 # Login
 Post : {{domain}}/api/users/login
-\n Body
 ```
 {
   "userName" : "sang",
