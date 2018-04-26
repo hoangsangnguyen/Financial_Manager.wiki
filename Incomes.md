@@ -93,7 +93,7 @@ GET: {{domain}}/api/users/:userID/jars/:jarID/incomes/:incomeID
 
 # Filter income by period time
 GET: {{domain}}/api/users/:userID/jars/:jarID/incomes?from=yyyy-mm-dd&to=yyyy-mm-dd
-# HEADER : {{token}}
+### HEADER : {{token}}
 ### Result
 ```
 {
