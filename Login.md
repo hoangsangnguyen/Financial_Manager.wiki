@@ -62,7 +62,7 @@ PUT : {{domain}}/api/users/:userID
     "email": "an@asd",
     "phone": 1234560,
     "password": "abcd",
-    "avatarUrl": "http://sixfinancialbox.azurewebsites.net/201805071317446368_download.jpg"
+    "avatarUrl": "domain://201805071317446368_download.jpg"
 }
 ```
 ### Result : 
@@ -79,7 +79,7 @@ PUT : {{domain}}/api/users/:userID
         "userName": "nhat",
         "password": "abcd",
         "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6Im5oYXQiLCJuYmYiOjE1MjUxNzQ3NjYsImV4cCI6MTUyNTc3OTU2NiwiaWF0IjoxNTI1MTc0NzY2LCJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjUwMTkxIiwiYXVkIjoiaHR0cDovL2xvY2FsaG9zdDo1MDE5MSJ9.Iy38PfNSLjFMQo7YthPZrHRiMCdRWeNvwHKTuNAig28",
-        "avatarUrl": "http://sixfinancialbox.azurewebsites.net/201805071317446368_download.jpg"
+        "avatarUrl": "domain://201805071317446368_download.jpg"
     }
 }
 ```
