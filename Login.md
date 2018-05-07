@@ -49,6 +49,39 @@ Header: {{token}}
     }
 }
 ```
+# Update User
+PUT : {{domain}}/api/users/f2e399ff-95a1-4b4b-a7f4-c2bc12aadfdd
+### Header : {{token}}
+### Body: 
+```
+{
+	"firstName": "nhat",
+    "lastName": "def",
+    "email": "an@asd",
+    "phone": 1234560,
+    "password": "abcd",
+    "avatarUrl": "http://sixfinancialbox.azurewebsites.net/201805071317446368_download.jpg"
+}
+```
+### Result : 
+```
+{
+    "success": true,
+    "message": "Update user succeed",
+    "results": {
+        "_id": "f2e399ff-95a1-4b4b-a7f4-c2bc12aadfdd",
+        "firstName": "nhat",
+        "lastName": "def",
+        "email": "an@asd",
+        "phone": "1234560",
+        "userName": "nhat",
+        "password": "abcd",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6Im5oYXQiLCJuYmYiOjE1MjUxNzQ3NjYsImV4cCI6MTUyNTc3OTU2NiwiaWF0IjoxNTI1MTc0NzY2LCJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjUwMTkxIiwiYXVkIjoiaHR0cDovL2xvY2FsaG9zdDo1MDE5MSJ9.Iy38PfNSLjFMQo7YthPZrHRiMCdRWeNvwHKTuNAig28",
+        "avatarUrl": "http://sixfinancialbox.azurewebsites.net/201805071317446368_download.jpg"
+    }
+}
+```
+
 
 # Login
 Post : {{domain}}/api/users/login
