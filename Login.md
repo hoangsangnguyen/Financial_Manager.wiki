@@ -50,7 +50,7 @@ Header: {{token}}
 }
 ```
 # Update User
-PUT : {{domain}}/api/users/f2e399ff-95a1-4b4b-a7f4-c2bc12aadfdd
+PUT : {{domain}}/api/users/:userID
 ### Header : {{token}}
 ### Body: 
 ```
